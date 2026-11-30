@@ -11,6 +11,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Mahavir717-virda/LeetCode/tree/master/0496-next-greater-element-i) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Mahavir717-virda/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1357-apply-discount-every-n-orders](https://github.com/Mahavir717-virda/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Mahavir717-virda/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Math
 |  |
@@ -44,6 +45,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | [0409-longest-palindrome](https://github.com/Mahavir717-virda/LeetCode/tree/master/0409-longest-palindrome) |
 | [0496-next-greater-element-i](https://github.com/Mahavir717-virda/LeetCode/tree/master/0496-next-greater-element-i) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Mahavir717-virda/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1357-apply-discount-every-n-orders](https://github.com/Mahavir717-virda/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Greedy
 |  |
 | ------- |
@@ -72,4 +74,8 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Mahavir717-virda/LeetCode/tree/master/0496-next-greater-element-i) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Mahavir717-virda/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
