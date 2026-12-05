@@ -37,11 +37,13 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | [0409-longest-palindrome](https://github.com/Mahavir717-virda/LeetCode/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/Mahavir717-virda/LeetCode/tree/master/0412-fizz-buzz) |
 | [0917-reverse-only-letters](https://github.com/Mahavir717-virda/LeetCode/tree/master/0917-reverse-only-letters) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mahavir717-virda/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mahavir717-virda/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Mahavir717-virda/LeetCode/tree/master/0412-fizz-buzz) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mahavir717-virda/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
 |  |
 | ------- |
@@ -77,6 +79,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Mahavir717-virda/LeetCode/tree/master/0496-next-greater-element-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mahavir717-virda/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
