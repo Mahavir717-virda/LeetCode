@@ -18,4 +18,12 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Mahavir717-virda/LeetCode/tree/master/0682-baseball-game) |
+## Two Pointers
+|  |
+| ------- |
+| [0557-reverse-words-in-a-string-iii](https://github.com/Mahavir717-virda/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
+## String
+|  |
+| ------- |
+| [0557-reverse-words-in-a-string-iii](https://github.com/Mahavir717-virda/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 <!---LeetCode Topics End-->
