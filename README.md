@@ -10,6 +10,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Mahavir717-virda/LeetCode/tree/master/0682-baseball-game) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -26,4 +27,12 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Mahavir717-virda/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
+## Hash Table
+|  |
+| ------- |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 <!---LeetCode Topics End-->
