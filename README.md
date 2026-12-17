@@ -11,6 +11,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | ------- |
 | [0682-baseball-game](https://github.com/Mahavir717-virda/LeetCode/tree/master/0682-baseball-game) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
 ## Stack
 |  |
 | ------- |
@@ -23,6 +24,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Mahavir717-virda/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
 ## String
 |  |
 | ------- |
@@ -31,8 +33,13 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
 ## Counting
 |  |
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
 <!---LeetCode Topics End-->
