@@ -15,6 +15,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## Stack
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/Mahavir717-virda/LeetCode/tree/master/0394-decode-string) |
 | [0682-baseball-game](https://github.com/Mahavir717-virda/LeetCode/tree/master/0682-baseball-game) |
 ## Simulation
 |  |
@@ -28,6 +29,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## String
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/Mahavir717-virda/LeetCode/tree/master/0394-decode-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Mahavir717-virda/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 ## Hash Table
 |  |
@@ -42,4 +44,8 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/Mahavir717-virda/LeetCode/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
