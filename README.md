@@ -31,15 +31,18 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | ------- |
 | [0394-decode-string](https://github.com/Mahavir717-virda/LeetCode/tree/master/0394-decode-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Mahavir717-virda/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
 | ------- |
@@ -48,4 +51,12 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/Mahavir717-virda/LeetCode/tree/master/0394-decode-string) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
