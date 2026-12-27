@@ -21,6 +21,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Mahavir717-virda/LeetCode/tree/master/0682-baseball-game) |
+| [3894-traffic-signal-color](https://github.com/Mahavir717-virda/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -32,6 +33,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | [0394-decode-string](https://github.com/Mahavir717-virda/LeetCode/tree/master/0394-decode-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Mahavir717-virda/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Mahavir717-virda/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -59,4 +61,8 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Mahavir717-virda/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
