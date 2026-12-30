@@ -11,6 +11,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | ------- |
 | [0682-baseball-game](https://github.com/Mahavir717-virda/LeetCode/tree/master/0682-baseball-game) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
 ## Stack
 |  |
@@ -32,18 +33,21 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | ------- |
 | [0394-decode-string](https://github.com/Mahavir717-virda/LeetCode/tree/master/0394-decode-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Mahavir717-virda/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Mahavir717-virda/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
