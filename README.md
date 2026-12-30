@@ -13,6 +13,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mahavir717-virda/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Stack
 |  |
 | ------- |
@@ -69,4 +70,8 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Mahavir717-virda/LeetCode/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mahavir717-virda/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
