@@ -55,6 +55,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Mahavir717-virda/LeetCode/tree/master/0278-first-bad-version) |
 | [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
 ## Recursion
 |  |
@@ -81,4 +82,8 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Mahavir717-virda/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Mahavir717-virda/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
