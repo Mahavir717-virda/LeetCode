@@ -14,6 +14,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2381-shifting-letters-ii](https://github.com/Mahavir717-virda/LeetCode/tree/master/2381-shifting-letters-ii) |
 | [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
+| [3355-zero-array-transformation-i](https://github.com/Mahavir717-virda/LeetCode/tree/master/3355-zero-array-transformation-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mahavir717-virda/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Stack
 |  |
@@ -77,6 +78,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [2381-shifting-letters-ii](https://github.com/Mahavir717-virda/LeetCode/tree/master/2381-shifting-letters-ii) |
+| [3355-zero-array-transformation-i](https://github.com/Mahavir717-virda/LeetCode/tree/master/3355-zero-array-transformation-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mahavir717-virda/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Graph Theory
 |  |
