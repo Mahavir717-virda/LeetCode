@@ -36,6 +36,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | ------- |
 | [0394-decode-string](https://github.com/Mahavir717-virda/LeetCode/tree/master/0394-decode-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Mahavir717-virda/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Mahavir717-virda/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2381-shifting-letters-ii](https://github.com/Mahavir717-virda/LeetCode/tree/master/2381-shifting-letters-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -44,6 +45,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Mahavir717-virda/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mahavir717-virda/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Mahavir717-virda/LeetCode/tree/master/2540-minimum-common-value) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahavir717-virda/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
